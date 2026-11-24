@@ -1,3 +1,5 @@
+> **This project moved to [business-ops-tools/StokPro](https://github.com/zelihaguven/business-ops-tools/tree/main/StokPro).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # StokPro - Fabric Production Tracker Web (English)
 
 ## Project Description
